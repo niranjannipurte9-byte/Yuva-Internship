@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Personal Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My Portfolio</h1>
+
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home">
+            <h2>Hello, I'm Niranjan</h2>
+
+            <img
+                src="https://placehold.co/200x200/0284c7/ffffff?text=Profile"
+                alt="Profile placeholder image"
+                class="profile-img">
+
+            <p>Welcome to my personal portfolio website!</p>
+            <p>I am an Engineering Student and a beginner Web Developer.</p>
+        </section>
+
+        <section id="about">
+            <h2 class="section-title">About Me</h2>
+
+            <p>
+                I am an engineering student interested in technology
+                and web development. I enjoy learning new skills and
+                creating websites using HTML and CSS.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2 class="section-title">My Skills</h2>
+
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Python (Basic)</li>
+                <li>SQL (Basic)</li>
+                <li>Problem Solving</li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <h2 class="section-title">My Projects</h2>
+
+            <div class="projects">
+
+                <article class="card">
+                    <img src="https://placehold.co/400x200/e0f2fe/0f172a?text=Portfolio"
+                         alt="Portfolio website preview">
+                    <h3>Portfolio Website</h3>
+                    <p>A personal website created using HTML and CSS.</p>
+                </article>
+
+                <article class="card">
+                    <img src="https://placehold.co/400x200/dbeafe/0f172a?text=Registration"
+                         alt="Student registration page preview">
+                    <h3>Student Registration Page</h3>
+                    <p>A simple student registration webpage.</p>
+                </article>
+
+                <article class="card">
+                    <img src="https://placehold.co/400x200/fef3c7/0f172a?text=Landing+Page"
+                         alt="Landing page project preview">
+                    <h3>Landing Page</h3>
+                    <p>A simple landing page created using HTML and CSS.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2 class="section-title">Contact Me</h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your name" required>
+
+                <label for="email">Your Email:</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+
+                <label for="message">Your Message:</label>
+                <textarea id="message" name="message" rows="5"
+                          placeholder="Write your message" required></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Personal Portfolio. All Rights Reserved.</p>
+        <p>Created using HTML and CSS.</p>
+    </footer>
+
+</body>
+</html>
